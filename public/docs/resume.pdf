@@ -33,7 +33,7 @@ stream
 0.105 0.155 0.255 rg BT /F2 11 Tf 48 545 Td (Fubo | Senior Software Engineer) Tj ET
 0.29 0.34 0.42 rg BT /F1 9.8 Tf 48 530 Td (2022 - Present) Tj ET
 0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 517 Td (- Led migration from native to shared Media Source Extensions \(MSE\) playback across smart TV) Tj ET
-0.105 0.155 0.255 rg BT /F1 10.3 Tf 59 504 Td (platforms, serving approximately 150,000 concurrent viewers.) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 59 504 Td (platforms, serving approximately 300,000 concurrent viewers.) Tj ET
 0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 489 Td (- Moved legacy playback infrastructure into a reusable cross-platform core; helped deliver) Tj ET
 0.105 0.155 0.255 rg BT /F1 10.3 Tf 59 476 Td (simultaneous video playback \(Multiview\) and safer player controls.) Tj ET
 0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 461 Td (- Built production observability and debugging tools, including a CLI AI assistant for) Tj ET

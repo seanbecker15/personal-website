@@ -69,7 +69,7 @@ export default function Index({ posts }) {
           aria-label="Production engineering experience"
         >
           <div>
-            <span className={styles.proofNumber}>~150K</span>
+            <span className={styles.proofNumber}>~300K</span>
             <p className={styles.proofCopy}>
               Concurrent viewers served by a shared playback architecture at
               Fubo.

@@ -38,7 +38,7 @@
           "title": "Fubo | Senior Software Engineer",
           "dates": "2022 - Present",
           "bullets": [
-            "Led migration from native to shared Media Source Extensions (MSE) playback across smart TV platforms, serving approximately 150,000 concurrent viewers.",
+            "Led migration from native to shared Media Source Extensions (MSE) playback across smart TV platforms, serving approximately 300,000 concurrent viewers.",
             "Moved legacy playback infrastructure into a reusable cross-platform core; helped deliver simultaneous video playback (Multiview) and safer player controls.",
             "Built production observability and debugging tools, including a CLI AI assistant for querying client analytics and playback quality metrics.",
             "Led resilience and recovery work across playback, connectivity, app lifecycle and live-to-startover transitions."
