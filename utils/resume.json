@@ -1,7 +1,9 @@
 {
   "name": "Sean Becker",
   "headline": "Software Engineer",
-  "description": "I build practical software, web applications, automation and developer tools. I write about what I learn along the way.",
+  "tagline": "Agent-native systems. Production engineering.",
+  "description": "Senior software engineer building agent-facing tools and reliable software systems, with experience delivering production technology at scale.",
+  "hero": "Building software for a world of agents.",
   "links": [
     {
       "label": "seanbecker.me",
@@ -10,65 +12,69 @@
     {
       "label": "github.com/seanbecker15",
       "url": "https://github.com/seanbecker15"
+    },
+    {
+      "label": "linkedin.com/in/seanmbecker",
+      "url": "https://www.linkedin.com/in/seanmbecker"
+    },
+    {
+      "label": "sean.becker15@gmail.com",
+      "url": "mailto:sean.becker15@gmail.com"
     }
   ],
   "sections": [
     {
-      "title": "Overview",
+      "title": "Professional Summary",
       "entries": [
         {
-          "description": "Software engineer with experience building web applications, reliable automation and developer tooling. Focused on clear interfaces, maintainable systems and solving real problems."
+          "description": "Senior software engineer and technical lead with experience delivering production systems at scale. Now focused on agent-facing interfaces, context, observability and reliable execution. I build software that helps AI agents do useful work and verify what happened."
         }
       ]
     },
     {
-      "title": "Selected projects",
+      "title": "Work Experience",
       "entries": [
         {
-          "title": "Tiny Log MCP",
-          "description": "Open-source log collector and MCP server that lets coding agents inspect application logs across devices.",
+          "title": "Fubo | Senior Software Engineer",
+          "dates": "2022 - Present",
+          "bullets": [
+            "Led migration from native to shared Media Source Extensions (MSE) playback across smart TV platforms, serving approximately 150,000 concurrent viewers.",
+            "Moved legacy playback infrastructure into a reusable cross-platform core; helped deliver simultaneous video playback (Multiview) and safer player controls.",
+            "Built production observability and debugging tools, including a CLI AI assistant for querying client analytics and playback quality metrics.",
+            "Led resilience and recovery work across playback, connectivity, app lifecycle and live-to-startover transitions."
+          ]
+        },
+        {
+          "title": "Clarity Partners | Software Engineer",
+          "dates": "2018 - 2022",
+          "bullets": [
+            "Led application architecture for three public-sector systems; developed Chicago Police Department records management tooling used by 12,000+ officers and staff.",
+            "Built high-load election call-center reporting software used in 2020, and CI/CD tooling across 9 environments and 15 Jenkins projects."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Selected Projects",
+      "entries": [
+        {
+          "title": "Tiny Log MCP | Agent observability",
+          "description": "Created an open-source Model Context Protocol (MCP) server that gives coding agents live, filtered access to application logs across browser, backend and tests.",
           "url": "https://github.com/seanbecker15/tiny-log-mcp",
           "linkLabel": "github.com/seanbecker15/tiny-log-mcp"
         },
         {
-          "title": "Fantasy football automation",
-          "description": "Built a scraper to retrieve league results, normalize data and preserve an existing spreadsheet workflow across multiple seasons.",
-          "url": "https://seanbecker.me/blog/keeping-fantasy-alive",
-          "linkLabel": "seanbecker.me/blog/keeping-fantasy-alive"
-        },
-        {
-          "title": "AT Protocol identity",
-          "description": "Documented how to connect a Bluesky identity to an independently owned domain using the AT Protocol.",
-          "url": "https://seanbecker.me/blog/claiming-my-own-at-handle",
-          "linkLabel": "seanbecker.me/blog/claiming-my-own-at-handle"
+          "title": "Agent Harness | Workflow orchestration",
+          "description": "Prototyped a reusable agent workflow for planning, execution, verification and iteration against explicit acceptance criteria; tested with real Claude Code runs.",
+          "status": "In development"
         }
       ]
     },
     {
-      "title": "Technical writing",
+      "title": "Skills",
       "entries": [
         {
-          "title": "JavaScript Execution Paths",
-          "url": "https://seanbecker.me/blog/execution-paths",
-          "linkLabel": "Read article"
-        },
-        {
-          "title": "Building a chat interface with server-sent events",
-          "url": "https://seanbecker.me/blog/chatgpt-text-completion",
-          "linkLabel": "Read article"
-        },
-        {
-          "title": "Wake-on-LAN for LG TVs with Node.js",
-          "url": "https://seanbecker.me/blog/lg-wake-on-lan",
-          "linkLabel": "Read article"
-        }
-      ]
-    },
-    {
-      "title": "Technical focus",
-      "entries": [
-        {
-          "description": "JavaScript, TypeScript, React, Node.js; web applications, browser APIs, automation, streaming interfaces and developer tooling."
+          "description": "Agent tooling, Model Context Protocol (MCP), AI-assisted development, system design, TypeScript, Node.js, React, API design, production observability, automation, CI/CD, streaming and distributed client systems."
         }
       ]
     },
@@ -77,9 +83,10 @@
       "entries": [
         {
           "title": "Purdue University",
-          "description": "B.S. in Computer Science, minor in Business Management (2019)"
+          "description": "B.S. in Computer Science; Minor in Business Management | 2019"
         }
       ]
     }
-  ]
+  ],
+  "location": "Chicago, IL"
 }

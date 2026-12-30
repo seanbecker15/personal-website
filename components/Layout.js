@@ -14,7 +14,7 @@ export function GradientBackground({ variant, className }) {
   return <div className={classes} />;
 }
 
-export default function Layout({ children }) {
+export default function Layout({ children, wide = false }) {
   const setAppTheme = () => {
     const darkMode = localStorage.getItem('theme') === 'dark';
     const lightMode = localStorage.getItem('theme') === 'light';
@@ -55,7 +55,11 @@ export default function Layout({ children }) {
 
   return (
     <div className="relative pb-16 overflow-hidden">
-      <div className="flex flex-col items-center max-w-2xl w-full mx-auto">
+      <div
+        className={`flex flex-col items-center w-full mx-auto ${
+          wide ? 'max-w-5xl' : 'max-w-2xl'
+        }`}
+      >
         {children}
       </div>
     </div>

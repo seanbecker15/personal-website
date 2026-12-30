@@ -7,7 +7,7 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [8 0 R 9 0 R 10 0 R 11 0 R 12 0 R] >>
 endobj
 4 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -16,95 +16,91 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Length 3067 >>
+<< /Length 4598 >>
 stream
-0.12 0.16 0.21 rg BT /F2 30 Tf 54 742 Td (Sean Becker) Tj ET
-0.29 0.34 0.40 rg BT /F1 15 Tf 54 707 Td (Software Engineer) Tj ET
-0.10 0.31 0.47 rg BT /F1 10 Tf 54 684 Td (seanbecker.me) Tj ET
-0.10 0.31 0.47 rg BT /F1 10 Tf 54 670 Td (github.com/seanbecker15) Tj ET
-0.77 0.81 0.85 RG 0.5 w 54 652 m 558 652 l S
-0.10 0.31 0.47 rg BT /F2 10 Tf 54 640 Td (OVERVIEW) Tj ET
-0.12 0.16 0.21 rg BT /F1 10.5 Tf 54 620 Td (Software engineer with experience building web applications, reliable automation and developer) Tj ET
-0.12 0.16 0.21 rg BT /F1 10.5 Tf 54 606 Td (tooling. Focused on clear interfaces, maintainable systems and solving real problems.) Tj ET
-0.77 0.81 0.85 RG 0.5 w 54 587 m 558 587 l S
-0.10 0.31 0.47 rg BT /F2 10 Tf 54 575 Td (SELECTED PROJECTS) Tj ET
-0.12 0.16 0.21 rg BT /F2 11 Tf 54 555 Td (Tiny Log MCP) Tj ET
-0.12 0.16 0.21 rg BT /F1 10.5 Tf 54 540 Td (Open-source log collector and MCP server that lets coding agents inspect application logs) Tj ET
-0.12 0.16 0.21 rg BT /F1 10.5 Tf 54 526 Td (across devices.) Tj ET
-0.10 0.31 0.47 rg BT /F1 10 Tf 54 512 Td (github.com/seanbecker15/tiny-log-mcp) Tj ET
-0.12 0.16 0.21 rg BT /F2 11 Tf 54 494 Td (Fantasy football automation) Tj ET
-0.12 0.16 0.21 rg BT /F1 10.5 Tf 54 479 Td (Built a scraper to retrieve league results, normalize data and preserve an existing) Tj ET
-0.12 0.16 0.21 rg BT /F1 10.5 Tf 54 465 Td (spreadsheet workflow across multiple seasons.) Tj ET
-0.10 0.31 0.47 rg BT /F1 10 Tf 54 451 Td (seanbecker.me/blog/keeping-fantasy-alive) Tj ET
-0.12 0.16 0.21 rg BT /F2 11 Tf 54 433 Td (AT Protocol identity) Tj ET
-0.12 0.16 0.21 rg BT /F1 10.5 Tf 54 418 Td (Documented how to connect a Bluesky identity to an independently owned domain using the AT) Tj ET
-0.12 0.16 0.21 rg BT /F1 10.5 Tf 54 404 Td (Protocol.) Tj ET
-0.10 0.31 0.47 rg BT /F1 10 Tf 54 390 Td (seanbecker.me/blog/claiming-my-own-at-handle) Tj ET
-0.77 0.81 0.85 RG 0.5 w 54 371 m 558 371 l S
-0.10 0.31 0.47 rg BT /F2 10 Tf 54 359 Td (TECHNICAL WRITING) Tj ET
-0.12 0.16 0.21 rg BT /F2 11 Tf 54 339 Td (JavaScript Execution Paths) Tj ET
-0.10 0.31 0.47 rg BT /F1 10 Tf 54 324 Td (Read article) Tj ET
-0.12 0.16 0.21 rg BT /F2 11 Tf 54 306 Td (Building a chat interface with server-sent events) Tj ET
-0.10 0.31 0.47 rg BT /F1 10 Tf 54 291 Td (Read article) Tj ET
-0.12 0.16 0.21 rg BT /F2 11 Tf 54 273 Td (Wake-on-LAN for LG TVs with Node.js) Tj ET
-0.10 0.31 0.47 rg BT /F1 10 Tf 54 258 Td (Read article) Tj ET
-0.77 0.81 0.85 RG 0.5 w 54 239 m 558 239 l S
-0.10 0.31 0.47 rg BT /F2 10 Tf 54 227 Td (TECHNICAL FOCUS) Tj ET
-0.12 0.16 0.21 rg BT /F1 10.5 Tf 54 207 Td (JavaScript, TypeScript, React, Node.js; web applications, browser APIs, automation, streaming) Tj ET
-0.12 0.16 0.21 rg BT /F1 10.5 Tf 54 193 Td (interfaces and developer tooling.) Tj ET
-0.77 0.81 0.85 RG 0.5 w 54 174 m 558 174 l S
-0.10 0.31 0.47 rg BT /F2 10 Tf 54 162 Td (EDUCATION) Tj ET
-0.12 0.16 0.21 rg BT /F2 11 Tf 54 142 Td (Purdue University) Tj ET
-0.12 0.16 0.21 rg BT /F1 10.5 Tf 54 127 Td (B.S. in Computer Science, minor in Business Management \(2019\)) Tj ET
+0.105 0.155 0.255 rg BT /F2 31 Tf 48 746 Td (Sean Becker) Tj ET
+0.105 0.155 0.255 rg BT /F2 16 Tf 48 711 Td (Software Engineer) Tj ET
+0.16 0.33 0.66 rg BT /F1 12 Tf 48 691 Td (Agent-native systems. Production engineering. | Chicago, IL) Tj ET
+0.16 0.33 0.66 rg BT /F1 9.7 Tf 48 669 Td (seanbecker.me  |  sean.becker15@gmail.com) Tj ET
+0.16 0.33 0.66 rg BT /F1 9.7 Tf 48 655 Td (github.com/seanbecker15  |  linkedin.com/in/seanmbecker) Tj ET
+0.78 0.82 0.89 RG 0.5 w 48 644 m 564 644 l S
+0.16 0.33 0.66 rg BT /F2 12 Tf 48 631 Td (Professional Summary) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 48 612 Td (Senior software engineer and technical lead with experience delivering production systems at) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 48 599 Td (scale. Now focused on agent-facing interfaces, context, observability and reliable execution. I) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 48 586 Td (build software that helps AI agents do useful work and verify what happened.) Tj ET
+0.78 0.82 0.89 RG 0.5 w 48 577 m 564 577 l S
+0.16 0.33 0.66 rg BT /F2 12 Tf 48 564 Td (Work Experience) Tj ET
+0.105 0.155 0.255 rg BT /F2 11 Tf 48 545 Td (Fubo | Senior Software Engineer) Tj ET
+0.29 0.34 0.42 rg BT /F1 9.8 Tf 48 530 Td (2022 - Present) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 517 Td (- Led migration from native to shared Media Source Extensions \(MSE\) playback across smart TV) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 59 504 Td (platforms, serving approximately 150,000 concurrent viewers.) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 489 Td (- Moved legacy playback infrastructure into a reusable cross-platform core; helped deliver) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 59 476 Td (simultaneous video playback \(Multiview\) and safer player controls.) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 461 Td (- Built production observability and debugging tools, including a CLI AI assistant for) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 59 448 Td (querying client analytics and playback quality metrics.) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 433 Td (- Led resilience and recovery work across playback, connectivity, app lifecycle and) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 59 420 Td (live-to-startover transitions.) Tj ET
+0.105 0.155 0.255 rg BT /F2 11 Tf 48 402 Td (Clarity Partners | Software Engineer) Tj ET
+0.29 0.34 0.42 rg BT /F1 9.8 Tf 48 387 Td (2018 - 2022) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 374 Td (- Led application architecture for three public-sector systems; developed Chicago Police) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 59 361 Td (Department records management tooling used by 12,000+ officers and staff.) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 346 Td (- Built high-load election call-center reporting software used in 2020, and CI/CD tooling) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 59 333 Td (across 9 environments and 15 Jenkins projects.) Tj ET
+0.78 0.82 0.89 RG 0.5 w 48 322 m 564 322 l S
+0.16 0.33 0.66 rg BT /F2 12 Tf 48 309 Td (Selected Projects) Tj ET
+0.105 0.155 0.255 rg BT /F2 11 Tf 48 290 Td (Tiny Log MCP | Agent observability) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 48 275 Td (Created an open-source Model Context Protocol \(MCP\) server that gives coding agents live,) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 48 262 Td (filtered access to application logs across browser, backend and tests.) Tj ET
+0.16 0.33 0.66 rg BT /F1 9.7 Tf 48 249 Td (github.com/seanbecker15/tiny-log-mcp) Tj ET
+0.105 0.155 0.255 rg BT /F2 11 Tf 48 233 Td (Agent Harness | Workflow orchestration) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 48 218 Td (Prototyped a reusable agent workflow for planning, execution, verification and iteration) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 48 205 Td (against explicit acceptance criteria; tested with real Claude Code runs.) Tj ET
+0.78 0.82 0.89 RG 0.5 w 48 196 m 564 196 l S
+0.16 0.33 0.66 rg BT /F2 12 Tf 48 183 Td (Skills) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 48 164 Td (Agent tooling, Model Context Protocol \(MCP\), AI-assisted development, system design,) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 48 151 Td (TypeScript, Node.js, React, API design, production observability, automation, CI/CD, streaming) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 48 138 Td (and distributed client systems.) Tj ET
+0.78 0.82 0.89 RG 0.5 w 48 129 m 564 129 l S
+0.16 0.33 0.66 rg BT /F2 12 Tf 48 116 Td (Education) Tj ET
+0.105 0.155 0.255 rg BT /F2 11 Tf 48 97 Td (Purdue University) Tj ET
+0.105 0.155 0.255 rg BT /F1 10.3 Tf 48 82 Td (B.S. in Computer Science; Minor in Business Management | 2019) Tj ET
 endstream
 endobj
 7 0 obj
 << /Title (Sean Becker - Resume) /Author (Sean Becker) >>
 endobj
 8 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54 681 132 695] /Border [0 0 0] /A << /S /URI /URI (https://seanbecker.me/) >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 666 113.0 680] /Border [0 0 0] /A << /S /URI /URI (https://seanbecker.me/) >> >>
 endobj
 9 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54 667 192 681] /Border [0 0 0] /A << /S /URI /URI (https://github.com/seanbecker15) >> >>
+<< /Type /Annot /Subtype /Link /Rect [128.0 666 243.0 680] /Border [0 0 0] /A << /S /URI /URI (mailto:sean.becker15@gmail.com) >> >>
 endobj
 10 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54 509 270 523] /Border [0 0 0] /A << /S /URI /URI (https://github.com/seanbecker15/tiny-log-mcp) >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 652 163.0 666] /Border [0 0 0] /A << /S /URI /URI (https://github.com/seanbecker15) >> >>
 endobj
 11 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54 448 294 462] /Border [0 0 0] /A << /S /URI /URI (https://seanbecker.me/blog/keeping-fantasy-alive) >> >>
+<< /Type /Annot /Subtype /Link /Rect [178.0 652 313.0 666] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/seanmbecker) >> >>
 endobj
 12 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54 387 318 401] /Border [0 0 0] /A << /S /URI /URI (https://seanbecker.me/blog/claiming-my-own-at-handle) >> >>
-endobj
-13 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54 321 126 335] /Border [0 0 0] /A << /S /URI /URI (https://seanbecker.me/blog/execution-paths) >> >>
-endobj
-14 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54 288 126 302] /Border [0 0 0] /A << /S /URI /URI (https://seanbecker.me/blog/chatgpt-text-completion) >> >>
-endobj
-15 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54 255 126 269] /Border [0 0 0] /A << /S /URI /URI (https://seanbecker.me/blog/lg-wake-on-lan) >> >>
+<< /Type /Annot /Subtype /Link /Rect [48 246 249.6 260] /Border [0 0 0] /A << /S /URI /URI (https://github.com/seanbecker15/tiny-log-mcp) >> >>
 endobj
 xref
-0 16
+0 13
 0000000000 65535 f 
 0000000015 00000 n 
 0000000064 00000 n 
 0000000121 00000 n 
-0000000321 00000 n 
-0000000418 00000 n 
-0000000520 00000 n 
-0000003639 00000 n 
-0000003712 00000 n 
-0000003847 00000 n 
-0000003991 00000 n 
-0000004149 00000 n 
-0000004311 00000 n 
-0000004477 00000 n 
-0000004633 00000 n 
-0000004797 00000 n 
+0000000300 00000 n 
+0000000397 00000 n 
+0000000499 00000 n 
+0000005149 00000 n 
+0000005222 00000 n 
+0000005359 00000 n 
+0000005507 00000 n 
+0000005654 00000 n 
+0000005812 00000 n 
 trailer
-<< /Size 16 /Root 1 0 R /Info 7 0 R >>
+<< /Size 13 /Root 1 0 R /Info 7 0 R >>
 startxref
-4952
+5972
 %%EOF

@@ -9,7 +9,10 @@ export const person = {
   url: `${siteUrl}/`,
   jobTitle: resume.headline,
   description: resume.description,
-  sameAs: ['https://github.com/seanbecker15'],
+  sameAs: [
+    'https://github.com/seanbecker15',
+    'https://www.linkedin.com/in/seanmbecker',
+  ],
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'Purdue University' },
 };
 export const website = {

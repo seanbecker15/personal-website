@@ -1,76 +1,161 @@
 import Link from 'next/link';
-
-import Card from '../components/Card';
-import Footer from '../components/Footer';
-import Header from '../components/Header';
-import Layout, { GradientBackground } from '../components/Layout';
-import ArrowIcon from '../components/ArrowIcon';
-import { getGlobalData } from '../utils/global-data';
+import Layout from '../components/Layout';
 import SEO from '../components/SEO';
+import ProfileNav from '../components/ProfileNav';
+import styles from '../components/Profile.module.css';
 import resume from '../utils/resume.json';
 import { website } from '../utils/identity';
 import { generateRssFeed, getPosts } from '../utils/mdx-utils';
 
-export default function Index({ posts, globalData }) {
+export default function Index({ posts }) {
+  const selected = resume.sections.find((s) => s.title === 'Selected Projects');
   return (
-    <Layout>
+    <Layout wide>
       <SEO
         title="Sean Becker | Software Engineer"
         description={resume.description}
         structuredData={website}
       />
-      <Header name={globalData.name} />
-      <main className="w-full">
-        <section className="text-center px-6 mb-14">
-          <h1 className="text-4xl lg:text-5xl font-semibold mb-3">
-            Sean Becker
-          </h1>
-          <p className="text-xl mb-4">{resume.headline}</p>
-          <p className="max-w-xl mx-auto text-lg opacity-80">
-            {resume.description}
-          </p>
-          <nav
-            aria-label="Profile links"
-            className="flex flex-wrap justify-center gap-x-6 gap-y-3 mt-6"
+      <main className={styles.shell}>
+        <ProfileNav />
+        <section className={styles.hero}>
+          <div>
+            <h1 className={styles.name}>Sean Becker, Software Engineer</h1>
+            <h2 className={styles.heroTitle}>{resume.hero}</h2>
+            <p className={styles.lede}>
+              I build agent-facing tools and reliable software systems. My
+              background is delivering production technology at scale; my focus
+              now is how agents gain context, act and verify their work.
+            </p>
+            <div className={styles.actions}>
+              <Link href="/resume" className={styles.button}>
+                View experience
+              </Link>
+              <a
+                href="https://github.com/seanbecker15"
+                className={styles.plainLink}
+              >
+                Explore GitHub
+              </a>
+            </div>
+          </div>
+          <aside
+            className={styles.signal}
+            aria-label="How Tiny Log MCP gives coding agents live application context"
           >
-            <Link href="/blog/about-me" className="underline">
-              About
-            </Link>
-            <Link href="/resume" className="underline">
-              Resume
-            </Link>
-            <a href="https://github.com/seanbecker15" className="underline">
-              GitHub
-            </a>
-          </nav>
+            <p className={styles.signalName}>Tiny Log MCP</p>
+            <div className={styles.signalStep}>
+              <span className={styles.signalMark} />
+              Application logs
+            </div>
+            <div className={styles.signalConnector} />
+            <div className={styles.signalStep}>
+              <span className={styles.signalMark} />
+              Live, filtered context
+            </div>
+            <div className={styles.signalConnector} />
+            <div className={styles.signalStep}>
+              <span className={styles.signalMark} />
+              Coding agent
+            </div>
+            <p className={styles.signalHint}>
+              A working open-source tool for giving agents visibility into real
+              software.
+            </p>
+          </aside>
         </section>
-        <h2 className="text-2xl lg:text-3xl text-center mb-8">
-          {globalData.blogTitle}
-        </h2>
-        <ul className="w-full">
-          {posts.map((post) => (
-            <Card post={post} key={post.filePath} />
+        <section
+          className={styles.proof}
+          aria-label="Production engineering experience"
+        >
+          <div>
+            <span className={styles.proofNumber}>~150K</span>
+            <p className={styles.proofCopy}>
+              Concurrent viewers served by a shared playback architecture at
+              Fubo.
+            </p>
+          </div>
+          <div>
+            <span className={styles.proofNumber}>12K+</span>
+            <p className={styles.proofCopy}>
+              Officers and staff using records management tooling built at
+              Clarity Partners.
+            </p>
+          </div>
+        </section>
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Selected work</h2>
+          {selected.entries.map((entry) => (
+            <article className={styles.work} key={entry.title}>
+              <div>
+                <h3 className={styles.workTitle}>{entry.title}</h3>
+                <p className={styles.workDesc}>{entry.description}</p>
+              </div>
+              {entry.url ? (
+                <a className={styles.workLink} href={entry.url}>
+                  View project
+                </a>
+              ) : (
+                <span className={styles.workLink}>{entry.status}</span>
+              )}
+            </article>
           ))}
-        </ul>
+          <article className={styles.work}>
+            <div>
+              <h3 className={styles.workTitle}>Production engineering</h3>
+              <p className={styles.workDesc}>
+                Technical leadership, cross-platform architecture, observability
+                and reliability across large-scale products.
+              </p>
+            </div>
+            <Link className={styles.workLink} href="/resume">
+              Professional experience
+            </Link>
+          </article>
+        </section>
+        <section className={styles.section}>
+          <h2 className={styles.sectionTitle}>Writing</h2>
+          {posts
+            .filter(
+              (post) =>
+                ![
+                  'about-me.mdx',
+                  'professional-experience.mdx',
+                  'past-projects.mdx',
+                ].includes(post.filePath),
+            )
+            .map((post) => (
+              <article key={post.filePath} className={styles.work}>
+                <div>
+                  <h3 className={styles.workTitle}>
+                    <Link
+                      href={`/blog/${post.filePath.replace(/\.mdx?$/, '')}`}
+                    >
+                      {post.data.title}
+                    </Link>
+                  </h3>
+                  <p className={styles.workDesc}>{post.data.description}</p>
+                </div>
+                <Link
+                  className={styles.workLink}
+                  href={`/blog/${post.filePath.replace(/\.mdx?$/, '')}`}
+                >
+                  Read
+                </Link>
+              </article>
+            ))}
+        </section>
+        <footer className={styles.footer}>
+          Sean Becker <span aria-hidden="true">/</span> Software Engineer{' '}
+          <span aria-hidden="true">/</span>{' '}
+          <Link href="/blog/about-me">About</Link>
+        </footer>
       </main>
-      <Footer copyrightText={globalData.footerText} />
-      <GradientBackground
-        variant="large"
-        className="fixed top-20 opacity-40 dark:opacity-60"
-      />
-      <GradientBackground
-        variant="small"
-        className="absolute bottom-0 opacity-20 dark:opacity-10"
-      />
     </Layout>
   );
 }
 
 export function getStaticProps() {
   generateRssFeed();
-
-  const posts = getPosts();
-  const globalData = getGlobalData();
-
-  return { props: { posts, globalData } };
+  return { props: { posts: getPosts() } };
 }
