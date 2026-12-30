@@ -16,6 +16,7 @@ import Header from '../../components/Header';
 import Layout, { GradientBackground } from '../../components/Layout';
 import ProjectList from '../../components/ProjectList';
 import SEO from '../../components/SEO';
+import { postSchema } from '../../utils/identity';
 
 // Custom components/renderers to pass to MDX.
 // Since the MDX files aren't loaded by webpack, they have no knowledge of how
@@ -44,6 +45,7 @@ export default function PostPage({
   prevPost,
   nextPost,
   globalData,
+  slug,
 }) {
   let dateString = null;
   if (frontMatter.updated) {
@@ -59,6 +61,9 @@ export default function PostPage({
         ogImageTitle={frontMatter.title}
         description={frontMatter.description}
         image={frontMatter.image}
+        url={`/blog/${slug}`}
+        structuredData={postSchema(slug, frontMatter)}
+        noIndex={Boolean(frontMatter.hidden)}
       />
       <Header name={globalData.name} />
       <article className="px-6 md:px-0 w-full">
@@ -143,6 +148,7 @@ export const getStaticProps = async ({ params }) => {
       globalData,
       source: mdxSource,
       frontMatter: data,
+      slug: params.slug,
       prevPost,
       nextPost,
     },

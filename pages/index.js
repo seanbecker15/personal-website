@@ -7,17 +7,46 @@ import Layout, { GradientBackground } from '../components/Layout';
 import ArrowIcon from '../components/ArrowIcon';
 import { getGlobalData } from '../utils/global-data';
 import SEO from '../components/SEO';
+import resume from '../utils/resume.json';
+import { website } from '../utils/identity';
 import { generateRssFeed, getPosts } from '../utils/mdx-utils';
 
 export default function Index({ posts, globalData }) {
   return (
     <Layout>
-      <SEO title={globalData.name} description={globalData.blogTitle} />
+      <SEO
+        title="Sean Becker | Software Engineer"
+        description={resume.description}
+        structuredData={website}
+      />
       <Header name={globalData.name} />
       <main className="w-full">
-        <h1 className="text-3xl lg:text-5xl text-center mb-12">
+        <section className="text-center px-6 mb-14">
+          <h1 className="text-4xl lg:text-5xl font-semibold mb-3">
+            Sean Becker
+          </h1>
+          <p className="text-xl mb-4">{resume.headline}</p>
+          <p className="max-w-xl mx-auto text-lg opacity-80">
+            {resume.description}
+          </p>
+          <nav
+            aria-label="Profile links"
+            className="flex flex-wrap justify-center gap-x-6 gap-y-3 mt-6"
+          >
+            <Link href="/blog/about-me" className="underline">
+              About
+            </Link>
+            <Link href="/resume" className="underline">
+              Resume
+            </Link>
+            <a href="https://github.com/seanbecker15" className="underline">
+              GitHub
+            </a>
+          </nav>
+        </section>
+        <h2 className="text-2xl lg:text-3xl text-center mb-8">
           {globalData.blogTitle}
-        </h1>
+        </h2>
         <ul className="w-full">
           {posts.map((post) => (
             <Card post={post} key={post.filePath} />

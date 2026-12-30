@@ -7,10 +7,17 @@ import Header from '../../components/Header';
 import Layout, { GradientBackground } from '../../components/Layout';
 import { getGlobalData } from '../../utils/global-data';
 import Search from '../../components/Search';
+import SEO from '../../components/SEO';
 
 export default function SearchPage({ posts, globalData }) {
   return (
     <Layout>
+      <SEO
+        title="Search | Sean Becker"
+        description="Search technical writing"
+        url="/search"
+        noIndex
+      />
       <Header name={globalData.name} />
       <main className="w-full">
         <h1 className="text-3xl lg:text-5xl text-center mb-12">

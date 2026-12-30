@@ -1,0 +1,85 @@
+{
+  "name": "Sean Becker",
+  "headline": "Software Engineer",
+  "description": "I build practical software, web applications, automation and developer tools. I write about what I learn along the way.",
+  "links": [
+    {
+      "label": "seanbecker.me",
+      "url": "https://seanbecker.me/"
+    },
+    {
+      "label": "github.com/seanbecker15",
+      "url": "https://github.com/seanbecker15"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overview",
+      "entries": [
+        {
+          "description": "Software engineer with experience building web applications, reliable automation and developer tooling. Focused on clear interfaces, maintainable systems and solving real problems."
+        }
+      ]
+    },
+    {
+      "title": "Selected projects",
+      "entries": [
+        {
+          "title": "Tiny Log MCP",
+          "description": "Open-source log collector and MCP server that lets coding agents inspect application logs across devices.",
+          "url": "https://github.com/seanbecker15/tiny-log-mcp",
+          "linkLabel": "github.com/seanbecker15/tiny-log-mcp"
+        },
+        {
+          "title": "Fantasy football automation",
+          "description": "Built a scraper to retrieve league results, normalize data and preserve an existing spreadsheet workflow across multiple seasons.",
+          "url": "https://seanbecker.me/blog/keeping-fantasy-alive",
+          "linkLabel": "seanbecker.me/blog/keeping-fantasy-alive"
+        },
+        {
+          "title": "AT Protocol identity",
+          "description": "Documented how to connect a Bluesky identity to an independently owned domain using the AT Protocol.",
+          "url": "https://seanbecker.me/blog/claiming-my-own-at-handle",
+          "linkLabel": "seanbecker.me/blog/claiming-my-own-at-handle"
+        }
+      ]
+    },
+    {
+      "title": "Technical writing",
+      "entries": [
+        {
+          "title": "JavaScript Execution Paths",
+          "url": "https://seanbecker.me/blog/execution-paths",
+          "linkLabel": "Read article"
+        },
+        {
+          "title": "Building a chat interface with server-sent events",
+          "url": "https://seanbecker.me/blog/chatgpt-text-completion",
+          "linkLabel": "Read article"
+        },
+        {
+          "title": "Wake-on-LAN for LG TVs with Node.js",
+          "url": "https://seanbecker.me/blog/lg-wake-on-lan",
+          "linkLabel": "Read article"
+        }
+      ]
+    },
+    {
+      "title": "Technical focus",
+      "entries": [
+        {
+          "description": "JavaScript, TypeScript, React, Node.js; web applications, browser APIs, automation, streaming interfaces and developer tooling."
+        }
+      ]
+    },
+    {
+      "title": "Education",
+      "entries": [
+        {
+          "title": "Purdue University",
+          "description": "B.S. in Computer Science, minor in Business Management (2019)"
+        }
+      ]
+    }
+  ]
+}
