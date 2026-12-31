@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Head from 'next/head';
 import Layout from '../components/Layout';
 import SEO from '../components/SEO';
 import ProfileNav from '../components/ProfileNav';
@@ -11,6 +12,12 @@ export default function Index({ posts }) {
   const selected = resume.sections.find((s) => s.title === 'Selected Projects');
   return (
     <Layout wide>
+      <Head>
+        <meta
+          name="google-site-verification"
+          content="nvZRCDUztTgeHVl4b_558BpAtp7S_c00oltBuHrX5BI"
+        />
+      </Head>
       <SEO
         title="Sean Becker | Software Engineer"
         description={resume.description}
