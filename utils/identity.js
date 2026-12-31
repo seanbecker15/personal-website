@@ -14,7 +14,6 @@ export const person = {
   sameAs: [
     'https://github.com/seanbecker15',
     'https://www.linkedin.com/in/seanmbecker',
-    'https://x.com/TheSeanBecker',
     'https://www.npmjs.com/~seanbecker15',
     'https://bsky.app/profile/seanbecker.me',
   ],
