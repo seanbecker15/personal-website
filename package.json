@@ -1,7 +1,7 @@
 {
   "name": "personal-website",
-  "version": "49",
-  "versionDate": "12/31/2026 9:54:39 AM",
+  "version": "50",
+  "versionDate": "12/31/2026 9:56:44 AM",
   "description": "My personal website built with Next.js and TailwindCSS",
   "author": "Sean Becker",
   "homepage": "https://seanbecker.me",
@@ -25,7 +25,6 @@
     "@tailwindcss/typography": "^0.5.0",
     "@types/mdx": "^2.0.10",
     "@vercel/og": "^0.8.5",
-    "classnames": "^2.3.1",
     "feed": "^4.2.2",
     "fuse.js": "^7.0.0",
     "gray-matter": "^4.0.2",

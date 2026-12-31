@@ -1,39 +1,29 @@
 import Link from 'next/link';
-
-import Footer from '../components/Footer';
-import Header from '../components/Header';
-import Layout, { GradientBackground } from '../components/Layout';
-import ArrowIcon from '../components/ArrowIcon';
-import { getGlobalData } from '../utils/global-data';
+import Layout from '../components/Layout';
+import PostFooter from '../components/PostFooter';
+import ProfileNav from '../components/ProfileNav';
+import styles from '../components/Post.module.css';
+import profile from '../components/Profile.module.css';
 
 export default function Custom404() {
-  const globalData = getGlobalData();
-
   return (
-    <Layout>
-      <Header name={globalData.name} />
-      <main className="w-full">
-        <div className="text-center py-20">
-          <h1 className="text-6xl lg:text-8xl font-bold mb-4">404</h1>
-          <p className="text-2xl lg:text-3xl mb-8">Page Not Found</p>
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 text-lg hover:underline"
-          >
-            <ArrowIcon className="rotate-180" />
-            Back to Home
-          </Link>
-        </div>
-      </main>
-      <Footer copyrightText={globalData.footerText} />
-      <GradientBackground
-        variant="large"
-        className="fixed top-20 opacity-40 dark:opacity-60"
-      />
-      <GradientBackground
-        variant="small"
-        className="absolute bottom-0 opacity-20 dark:opacity-10"
-      />
+    <Layout wide>
+      <div className={profile.shell}>
+        <ProfileNav />
+        <main className={styles.post}>
+          <p className={profile.name}>404</p>
+          <h1 className={styles.title}>Page Not Found</h1>
+          <div className={profile.actions}>
+            <Link href="/" className={profile.button}>
+              Back to Home
+            </Link>
+            <Link href="/search" className={profile.plainLink}>
+              Search posts
+            </Link>
+          </div>
+        </main>
+        <PostFooter />
+      </div>
     </Layout>
   );
 }
