@@ -8,7 +8,7 @@ tags: ['frontend', 'browser', 'javascript']
 
 # Quick Quiz: What Does This Code Do?
 
-Four small snippets below. Each one is the kind of thing you'd skim past in a code review and nod along to. For each, the question is the same: **trace it in your head and predict what happens.** Make an actual guess before reading on. The interesting cases are the ones where your prediction and the runtime disagree.
+Four small snippets below. Each one is the kind of thing you'd skim past in a code review and nod along to. For each, the question is the same: **trace it in your head and predict what happens.** Make an actual guess before reading on.
 
 ## 1. Saving a draft
 
@@ -91,8 +91,6 @@ function getConfig(raw) {
 **When `raw` is empty, does `parseConfig(raw)` run?**
 
 Unlike `reject()`, `throw` does abort the current execution path. Control jumps to the nearest `catch`, so when `raw` is empty, `parseConfig(raw)` never runs. Execution leaves for the `catch` the instant the error is thrown.
-
-This is the genuine "stop here" behavior - the thing you may have _thought_ the other three did.
 
 ## The takeaway
 
