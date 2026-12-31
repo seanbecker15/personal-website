@@ -11,7 +11,7 @@ export default function ResumePage() {
     <Layout wide>
       <SEO
         title="Sean Becker | Software Engineer Resume"
-        description={resume.description}
+        description="Resume of Sean Becker, a Chicago software engineer: senior engineer at Fubo, creator of Tiny Log MCP, previously at Clarity Partners, Purdue graduate."
         url="/resume"
         structuredData={{
           '@context': 'https://schema.org',

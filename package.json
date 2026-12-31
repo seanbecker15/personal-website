@@ -1,7 +1,7 @@
 {
   "name": "personal-website",
-  "version": "49",
-  "versionDate": "12/31/2026 9:54:27 AM",
+  "version": "50",
+  "versionDate": "12/31/2026 9:56:44 AM",
   "description": "My personal website built with Next.js and TailwindCSS",
   "author": "Sean Becker",
   "homepage": "https://seanbecker.me",
