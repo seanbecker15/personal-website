@@ -50,7 +50,9 @@ export default function PostPage({
   return (
     <Layout wide>
       <SEO
-        title={`${frontMatter.title} - ${globalData.name}`}
+        title={
+          frontMatter.seoTitle || `${frontMatter.title} - ${globalData.name}`
+        }
         ogImageTitle={frontMatter.title}
         description={frontMatter.description}
         image={frontMatter.image}
@@ -69,6 +71,12 @@ export default function PostPage({
               )}
               {dateString && (
                 <p className={styles.date}>
+                  {!frontMatter.hidden && slug !== 'about-me' && (
+                    <>
+                      By <Link href="/blog/about-me">{globalData.name}</Link>
+                      {' • '}
+                    </>
+                  )}
                   {dateString}
                   {frontMatter.timeToRead &&
                     ` • ${frontMatter.timeToRead} min read`}

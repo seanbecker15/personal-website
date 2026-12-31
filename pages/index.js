@@ -157,7 +157,11 @@ export default function Index({ posts }) {
         <footer className={styles.footer}>
           Sean Becker <span aria-hidden="true">/</span> Software Engineer{' '}
           <span aria-hidden="true">/</span>{' '}
-          <Link href="/blog/about-me">About</Link>
+          <Link href="/blog/about-me">About Sean Becker</Link>{' '}
+          <span aria-hidden="true">/</span>{' '}
+          <a href="https://www.linkedin.com/in/seanmbecker" rel="me">
+            LinkedIn
+          </a>
         </footer>
       </main>
     </Layout>
@@ -166,5 +170,10 @@ export default function Index({ posts }) {
 
 export function getStaticProps() {
   generateRssFeed();
-  return { props: { posts: getPosts() } };
+  // Only what the list shows. Post bodies would triple the size of the page.
+  const posts = getPosts().map(({ filePath, data }) => ({
+    filePath,
+    data: { title: data.title, description: data.description },
+  }));
+  return { props: { posts } };
 }
