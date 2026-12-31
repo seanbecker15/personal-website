@@ -19,7 +19,7 @@ export default function Index({ posts }) {
         />
       </Head>
       <SEO
-        title="Sean Becker | Software Engineer in Chicago"
+        title="Sean Becker | Software Engineer Building Tools for AI Agents"
         description={siteDescription}
         structuredData={website}
       />
@@ -30,10 +30,11 @@ export default function Index({ posts }) {
             <h1 className={styles.name}>Sean Becker, Software Engineer</h1>
             <h2 className={styles.heroTitle}>{resume.hero}</h2>
             <p className={styles.lede}>
-              I&apos;m a software engineer in Chicago. I build agent-facing
-              tools and reliable software systems. My background is delivering
-              production technology at scale; my focus now is how agents gain
-              context, act and verify their work.
+              I&apos;m Sean Becker, a software engineer in Chicago. I build
+              tools and infrastructure that let AI agents work autonomously,
+              collaborate and verify their own work. I also build production
+              software at scale: at Fubo, I led the move to a smart TV playback
+              core that serves about 300,000 concurrent viewers.
             </p>
             <div className={styles.actions}>
               <Link href="/resume" className={styles.button}>
