@@ -36,7 +36,7 @@
       "entries": [
         {
           "title": "Fubo | Senior Software Engineer",
-          "dates": "2022 - Present",
+          "dates": "2021 - Present",
           "bullets": [
             "Led migration from native to shared Media Source Extensions (MSE) playback across smart TV platforms, serving approximately 300,000 concurrent viewers.",
             "Moved legacy playback infrastructure into a reusable cross-platform core; helped deliver simultaneous video playback (Multiview) and safer player controls.",
@@ -46,7 +46,7 @@
         },
         {
           "title": "Clarity Partners | Software Engineer",
-          "dates": "2018 - 2022",
+          "dates": "2018 - 2021",
           "bullets": [
             "Led application architecture for three public-sector systems; developed Chicago Police Department records management tooling used by 12,000+ officers and staff.",
             "Built high-load election call-center reporting software used in 2020, and CI/CD tooling across 9 environments and 15 Jenkins projects."

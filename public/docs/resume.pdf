@@ -31,7 +31,7 @@ stream
 0.78 0.82 0.89 RG 0.5 w 48 577 m 564 577 l S
 0.16 0.33 0.66 rg BT /F2 12 Tf 48 564 Td (Work Experience) Tj ET
 0.105 0.155 0.255 rg BT /F2 11 Tf 48 545 Td (Fubo | Senior Software Engineer) Tj ET
-0.29 0.34 0.42 rg BT /F1 9.8 Tf 48 530 Td (2022 - Present) Tj ET
+0.29 0.34 0.42 rg BT /F1 9.8 Tf 48 530 Td (2021 - Present) Tj ET
 0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 517 Td (- Led migration from native to shared Media Source Extensions \(MSE\) playback across smart TV) Tj ET
 0.105 0.155 0.255 rg BT /F1 10.3 Tf 59 504 Td (platforms, serving approximately 300,000 concurrent viewers.) Tj ET
 0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 489 Td (- Moved legacy playback infrastructure into a reusable cross-platform core; helped deliver) Tj ET
@@ -41,7 +41,7 @@ stream
 0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 433 Td (- Led resilience and recovery work across playback, connectivity, app lifecycle and) Tj ET
 0.105 0.155 0.255 rg BT /F1 10.3 Tf 59 420 Td (live-to-startover transitions.) Tj ET
 0.105 0.155 0.255 rg BT /F2 11 Tf 48 402 Td (Clarity Partners | Software Engineer) Tj ET
-0.29 0.34 0.42 rg BT /F1 9.8 Tf 48 387 Td (2018 - 2022) Tj ET
+0.29 0.34 0.42 rg BT /F1 9.8 Tf 48 387 Td (2018 - 2021) Tj ET
 0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 374 Td (- Led application architecture for three public-sector systems; developed Chicago Police) Tj ET
 0.105 0.155 0.255 rg BT /F1 10.3 Tf 59 361 Td (Department records management tooling used by 12,000+ officers and staff.) Tj ET
 0.105 0.155 0.255 rg BT /F1 10.3 Tf 50 346 Td (- Built high-load election call-center reporting software used in 2020, and CI/CD tooling) Tj ET
