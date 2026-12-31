@@ -68,8 +68,8 @@ export default function Index({ posts }) {
               Coding agent
             </div>
             <p className={styles.signalHint}>
-              A working open-source tool for giving agents visibility into real
-              software.
+              Lets coding agents read your app&apos;s logs while it runs. Open
+              source, with a live log viewer and zero dependencies.
             </p>
           </aside>
         </section>
