@@ -1,26 +1,24 @@
 ---
 title: Giving Coding Agents Runtime Evidence
-description: A reproducible debugging loop using Tiny Log MCP, filtered logs, cursors and an explicit success signal.
+description: How a coding agent can use Tiny Log MCP to find a bug in your app's logs and check the fix.
 date: Dec 30 2026
 updated: Dec 31 2026
 ---
 
-Source: [Tiny Log MCP](https://github.com/seanbecker15/tiny-log-mcp), an open-source, local log collector for coding agents.
+A coding agent can read your source code, but it can't see what happened when the code ran. Usually you end up pasting console output into the chat.
 
-Giving an agent access to a codebase is not the same as giving it access to what the code actually did. The source may suggest a fix, but runtime behavior is the evidence that the problem occurred and that a new execution succeeded.
+I built [Tiny Log MCP](https://github.com/seanbecker15/tiny-log-mcp) so the agent can read the logs itself. It's an open-source MCP server that runs locally and keeps recent logs in memory. The agent can filter them, read only what's new, or wait for a specific line.
 
-Tiny Log MCP connects an application's logs to a coding agent over the Model Context Protocol. It keeps a bounded, in-memory buffer while the session runs. The agent can filter the buffer, read from a cursor and wait for a specific event instead of asking someone to paste console output.
+## An example
 
-## A small, reproducible debugging loop
-
-Consider a checkout handler receiving this input:
+This checkout code has a bug:
 
 ```js
 const req = { totalCents: 2500 };
 const total = req.total.toFixed(2);
 ```
 
-The amount arrives as integer cents, not as `req.total`. The following experiment sends the actual exception and an unrelated health message into a dedicated local Tiny Log MCP process, then queries the MCP tool directly.
+The amount arrives in cents as `totalCents`, so `req.total` is undefined. I sent the resulting error to Tiny Log MCP along with an unrelated health check message, then asked for errors only:
 
 ```json
 {
@@ -29,20 +27,20 @@ The amount arrives as integer cents, not as `req.total`. The following experimen
 }
 ```
 
-The response contains a single matching error and cursor 2. Timestamps have been omitted from the transcript:
+It returns the error and leaves out the health check. I've removed the timestamps here:
 
 ```text
 1 entry, times UTC (cursor 2)
 #2 ERROR synthetic-api checkout-demo: Cannot read properties of undefined (reading 'toFixed')
 ```
 
-The health event is excluded and the error has now been observed, not inferred from the source. Fixing the calculation is straightforward:
+The fix:
 
 ```js
 const total = (req.totalCents / 100).toFixed(2);
 ```
 
-Now wait for an explicit success marker using the cursor from the first read:
+Then wait for a success message, starting after cursor 2 from the first read:
 
 ```json
 {
@@ -52,20 +50,22 @@ Now wait for an explicit success marker using the cursor from the first read:
 }
 ```
 
-The next observed event is the terminal success marker:
+It arrives with the right total:
 
 ```text
 1 entry through the until match, times UTC (cursor 3)
 #3 INFO synthetic-api checkout-demo: result=ok total=25.00
 ```
 
-A second filtered error read after cursor 2 produces no matching logs. The harness separately asserts that the calculated amount is correct. It does not just trust the log's success label.
+Checking for errors after cursor 2 finds nothing new.
 
 ## Why the cursor matters
 
-Deleting a shared log buffer before each edit is tempting, but it erases context for other consumers. A read cursor gives each agent its own boundary between previously observed events and new ones. An explicit completion marker also makes the verification more precise than an arbitrary sleep or an empty error query: silence alone is not proof that the code executed.
+You could clear the logs before each run, but other agents may be reading them too. With a cursor, each agent keeps its own place and sees only what's new.
 
-The useful pattern is **observe → change → execute → verify**, with the runtime observations tied to an identified execution. In a real application, use the request ID or execution ID rather than a generic success label, and assert the expected external behavior independently where possible.
+Waiting for a success message also matters. If there are no errors, the code may simply not have run.
+
+In a real app, log a request ID and wait for that instead of a generic `result=ok`. Test the result separately too, because a log line can say "ok" when the total is wrong.
 
 ## Try it on your own app
 
@@ -79,7 +79,7 @@ claude mcp add tiny-log -- npx -y tiny-log-mcp
 codex mcp add tiny-log -- npx -y tiny-log-mcp
 ```
 
-Then ask the agent to use tiny-log to inspect your app's logs. It gives you a link to a live log viewer that shows the same logs:
+Then ask the agent to use tiny-log to read your app's logs. It gives you a link to a viewer where you can watch the same logs:
 
 <img
   className="dark:hidden"
@@ -98,11 +98,9 @@ Then ask the agent to use tiny-log to inspect your app's logs. It gives you a li
   loading="lazy"
 />
 
-If you installed version 0.10.0, update it. In that version, a website could hang or crash the listener by sending it hostile logs, although it could not read them.
+## Run the example
 
-## Reproduce it
-
-The [standalone verification script](/demos/tiny-log-verification.mjs) requires Node 22 or newer. It was last run against version 0.11.0 on December 31, 2026. Clone the public repository, check out that release and run it:
+[This script](/demos/tiny-log-verification.mjs) runs the example above and checks each result. I last ran it on version 0.11.0:
 
 ```bash
 git clone https://github.com/seanbecker15/tiny-log-mcp.git
@@ -111,6 +109,4 @@ git checkout v0.11.0
 node /path/to/tiny-log-verification.mjs ./bin/tiny-log-mcp.js
 ```
 
-No model API key, runtime dependency installation or remote log service is required. The script uses a fresh ephemeral loopback listener, generates only synthetic data and closes the process afterward. It asserts that the error is isolated, the corrected amount equals $25.00, the success marker appears after the cursor and no new matching error is returned.
-
-This is a deterministic verification of the MCP interface and debugging pattern, not a benchmark of agent intelligence, autonomous bug fixing, or productivity. It is a small building block for a much larger idea: agents need to be able to check their work as rigorously as they generate it.
+It uses made-up data and doesn't need an API key.

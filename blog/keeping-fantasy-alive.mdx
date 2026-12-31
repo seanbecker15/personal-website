@@ -8,15 +8,9 @@ Source code found on [GitHub](https://github.com/seanbecker15/cbs-fantasy-toolin
 
 In 2020, CBS Sports changed their UI and broke a workflow my family had relied on for years.
 
-Nothing dramatic happened at once. The site still worked. Picks still showed up. But a small detail changed under the hood. HTML tables were replaced with deeply nested divs, and copy and paste stopped behaving the way it always had.
+The site still worked, but HTML tables were replaced with deeply nested divs, and copy and paste stopped working the way it always had. Scoring used to take about 5 to 10 minutes each week. Now it took close to an hour, every Tuesday.
 
-What used to take about 5 to 10 minutes each week suddenly took close to an hour. Every Tuesday. For a fantasy football league that had already been running for nearly two decades, that friction mattered more than it sounds.
-
-This repository exists for one reason: to keep a long-running league accurate, fair, and fun without forcing anyone to change how they participate.
-
-No new accounts.  
-No new platform.  
-No retraining required.
+I built this project to fix that without making anyone in the league change how they play.
 
 ---
 
@@ -26,7 +20,7 @@ Our league started in 2004. At first it was fully manual. Picks were written dow
 
 Over time we added custom rules, weekly bonuses, and manual verification steps. Those rules became part of the league’s identity. They also made scoring more complicated than what CBS supported out of the box.
 
-For years, that gap was handled with spreadsheets and process. It worked well enough until it didn’t.
+For years, we handled that with spreadsheets.
 
 ---
 
@@ -41,9 +35,9 @@ At a high level:
 - Correct picks earn points equal to that confidence
 - Incorrect picks earn zero
 
-The strategy is not just about picking winners. It is about deciding where to place confidence relative to your other picks.
+The strategy is in deciding how much confidence to put on each pick.
 
-On top of that, we have a couple of extra rules that materially affect standings:
+On top of that, we have a couple of extra rules that affect the standings:
 
 - **Most Wins Bonus**  
   The participant with the most correct picks in a week gets 5 bonus points
@@ -58,15 +52,11 @@ These bonuses are simple to explain but annoying to calculate, especially when y
 
 ## Why We Didn’t Switch Platforms
 
-From a technical perspective, switching platforms or building something custom would have been easier.
-
-From a practical perspective, it would have killed the league.
+Switching platforms or building something custom would have been easier technically, but it would have killed the league.
 
 This is a group of family and family friends. Some people have been participating for decades. Asking everyone to create new accounts, learn a new UI, and change habits they have had for years would have created a lot of friction.
 
-CBS Sports already hosts the league and it works well enough for picks. The goal was never to replace it. The goal was to work around its limitations.
-
-CBS stays the system of record.
+CBS Sports already hosts the league and it works well enough for picks, so I worked around its limitations.
 
 ---
 
@@ -86,81 +76,59 @@ The weekly flow looked like this:
 3. Verify the math
 4. Send out standings
 
-From roughly 2010 through 2020, this took very little time. The process was stable and predictable.
+From roughly 2010 through 2020, this took very little time.
 
-After the CBS UI change, it wasn’t. Data pasted into the wrong columns. Rows would shift. Sometimes values were just missing. The same task now took close to an hour and required way more manual cleanup.
-
-That was not sustainable.
+After the CBS UI change, data pasted into the wrong columns. Rows would shift. Sometimes values were just missing. The same task now took close to an hour and required way more manual cleanup.
 
 ---
 
 ## The First Fix
 
-The first version of this project was intentionally narrow in scope.
-
 I built a scraper that pulled league results directly from CBS Sports, normalized the data, and fed it back into the existing spreadsheet.
 
-The spreadsheet stayed on purpose.
+I kept the spreadsheet on purpose. My father is an auditor by trade, and he needs to review and spot check the numbers before publishing results. He also enjoys that part of the process.
 
-My father is an auditor by trade. Being able to review and spot check numbers before publishing results is non negotiable. He also genuinely enjoys that part of the process. The goal was not to replace him. It was to remove the brittle steps that had started breaking.
-
-Automation supported the workflow instead of taking it over.
-
-That scraper has now been running weekly for three seasons and has been boring in the best possible way.
+That scraper has now been running weekly for three seasons.
 
 ---
 
 ## Why the Project Grew
 
-Once reliable data ingestion existed, it was hard not to keep going.
-
-With clean data available, new ideas became possible:
+Once I had clean data, it was hard not to keep going. It opened up new ideas:
 
 - combining historical league results with Vegas odds
 - experimenting with different confidence allocation strategies
 - building charts just to see what patterns show up
 - creating APIs for live leaderboards and custom UIs
 
-At that point, the project stopped being just a scraper. It turned into a place to experiment with automation and analysis around something we already cared about.
-
-CBS Sports still stays the source of truth.
+CBS Sports is still the source of truth.
 
 ---
 
 ## What This Repository Does
 
-At a high level, this project:
+This project:
 
 - ingests NFL and league data from multiple sources
 - normalizes and analyzes that data
 - feeds results into emails, charts, databases, and real time views
 
-All without requiring league members to change platforms or behavior.
-
 ---
 
 ## What Comes Next
 
-This post focused on why the project exists.
-
-Future posts will dig into:
+Future posts will cover:
 
 - how a broken manual workflow was automated without disrupting people
 - how league history and Vegas odds can be combined to experiment with weekly picks
 - how the same data pipeline powers charts, APIs, and live standings
 
-Everything builds on the same idea: automate the fragile parts and keep humans in the loop where it matters.
-
 ---
 
 ## Thanks for Reading
 
-This started as a small fix to keep a long running league operational and slowly grew into a place to experiment with data, automation, and analysis.
-
-If you want to talk through any of the specifics, scoring rules, ingestion details, or design tradeoffs, you can reach me at:
+If you want to talk through any of the details, you can reach me at:
 
 - GitHub: https://github.com/seanbecker15
 - X: https://x.com/theseanbecker
 - Email: sean.becker15@gmail.com
-
-More detailed posts will follow as each part of the system is explored in depth.
