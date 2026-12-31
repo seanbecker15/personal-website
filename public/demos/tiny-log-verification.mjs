@@ -118,7 +118,8 @@ try {
     level_min: 'error',
     include: 'checkout-demo',
   });
-  assert.match(newerErrors, /No matching logs/);
+  // Older releases say "No matching logs"; 0.11.0 says "None of N ... match".
+  assert.match(newerErrors, /^(No matching logs|None of \d+ .*match)/);
   console.log(before, '\n\n' + after, '\n\n' + newerErrors);
   console.log(
     'PASS: failure isolated; correct amount; new terminal success; no matching new errors.',
