@@ -1,0 +1,50 @@
+---
+title: Letting Claude Read Logs From a Real TV
+description: Sending logs from a smart TV to Claude over the local network.
+date: Dec 31 2026
+---
+
+## The version I wrote by hand
+
+In 2021 I was in Cedar Rapids, Iowa, getting ready to launch our React Native sportsbook app at Fubo. We had an issue that we could only reproduce on a physical device, so I spent an hour making a web server that the app could send its logs to. It was about [20 lines of Node](https://github.com/seanbecker15/tiny-log-mcp/commit/6ac9473b4f97fd477f58c3d412aeea080b64daa0), 20 lines of HTML and, naturally, 50 lines of CSS. A log came in as a POST request and showed up on a web page.
+
+Once we had the logs, we resolved the issue in no more than 20 minutes.
+
+When I joined the smart TV team, I realized I could use the same server to get logs from a TV. Samsung, LG and the other brands each have a huge number of TV models, and the condition of those TVs varies. They also behave very differently from the browser on my laptop, especially when it comes to hardware constraints, DRM and Media Source Extensions (MSE).
+
+## Then I was the bottleneck
+
+The server put the logs on a web page for a person to read. That stopped being enough when I started diagnosing browser-specific issues with Claude. I'd prompt Claude to make a change, run it on my TV, then copy the logs back over.
+
+So in August 2026 I rebuilt the server for coding agents. It's now [Tiny Log MCP](https://github.com/seanbecker15/tiny-log-mcp). Apps still send it their logs, but Claude can read them itself over the Model Context Protocol (MCP).
+
+## Sending logs from the TV
+
+I added this to the method in the app's logger that every log goes through. `level` and `args` are that method's arguments:
+
+```js
+if (process.env.NODE_ENV === 'development') {
+  // My laptop's IP. localhost would be the TV.
+  fetch('http://192.0.2.2:7710/ingest', {
+    method: 'POST',
+    body: JSON.stringify({
+      source: 'samsung',
+      entries: [
+        { level, args: args.map((a) => (a instanceof Error ? a.stack : a)) },
+      ],
+    }),
+  }).catch(() => {});
+}
+```
+
+(Simplified serialization; `JSON.stringify` skips non-enumerable and inherited properties, so an `Error` or a `MediaError` turns into `{}`. That's why the code sends `a.stack`. For a `MediaError`, log `code` and `message` separately. Circular objects will throw.)
+
+By default Tiny Log only listens on my laptop, so I had to open it to my network before the TV could reach it. While it's open, anyone on that network can read, write and clear the logs.
+
+I was running the app from `file://` on the TV, so HTTPS didn't get in the way. For an app served over HTTPS, the browser may block the request as mixed content.
+
+## 30 minutes without logs
+
+I had one bug on the TV that I'd been prompting Claude to fix for 30 minutes, and it was still there. Then I had Claude add logs, which took 5 minutes, and prompted it again. 5 minutes later the bug was gone.
+
+It's what I did in Cedar Rapids: get the logs off the device, then fix the bug. This time Claude was the one reading them.
