@@ -2,17 +2,26 @@ import resume from './resume.json';
 
 export const siteUrl = 'https://seanbecker.me';
 export const personId = `${siteUrl}/#person`;
+export const siteDescription =
+  'Sean Becker is a senior software engineer in Chicago, working on Smart TV playback at Fubo and building open-source tools for AI coding agents.';
 export const person = {
   '@type': 'Person',
   '@id': personId,
   name: resume.name,
   url: `${siteUrl}/`,
   jobTitle: resume.headline,
-  description: resume.description,
+  description: siteDescription,
   sameAs: [
     'https://github.com/seanbecker15',
     'https://www.linkedin.com/in/seanmbecker',
+    'https://www.npmjs.com/~seanbecker15',
   ],
+  worksFor: {
+    '@type': 'Organization',
+    name: 'Fubo',
+    url: 'https://www.fubo.tv/',
+  },
+  homeLocation: { '@type': 'City', name: 'Chicago, Illinois' },
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'Purdue University' },
 };
 export const website = {
@@ -24,7 +33,7 @@ export const website = {
       '@id': `${siteUrl}/#website`,
       url: `${siteUrl}/`,
       name: 'Sean Becker',
-      description: resume.description,
+      description: siteDescription,
       publisher: { '@id': personId },
     },
   ],

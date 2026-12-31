@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seanbecker.me/sitemap.xml
+Sitemap: https://seanbecker.me/sitemap-pages.xml

@@ -5,7 +5,7 @@ import SEO from '../components/SEO';
 import ProfileNav from '../components/ProfileNav';
 import styles from '../components/Profile.module.css';
 import resume from '../utils/resume.json';
-import { website } from '../utils/identity';
+import { siteDescription, website } from '../utils/identity';
 import { generateRssFeed, getPosts } from '../utils/mdx-utils';
 
 export default function Index({ posts }) {
@@ -19,8 +19,8 @@ export default function Index({ posts }) {
         />
       </Head>
       <SEO
-        title="Sean Becker | Software Engineer"
-        description={resume.description}
+        title="Sean Becker | Software Engineer in Chicago"
+        description={siteDescription}
         structuredData={website}
       />
       <main className={styles.shell}>
@@ -30,9 +30,10 @@ export default function Index({ posts }) {
             <h1 className={styles.name}>Sean Becker, Software Engineer</h1>
             <h2 className={styles.heroTitle}>{resume.hero}</h2>
             <p className={styles.lede}>
-              I build agent-facing tools and reliable software systems. My
-              background is delivering production technology at scale; my focus
-              now is how agents gain context, act and verify their work.
+              I&apos;m a software engineer in Chicago. I build agent-facing
+              tools and reliable software systems. My background is delivering
+              production technology at scale; my focus now is how agents gain
+              context, act and verify their work.
             </p>
             <div className={styles.actions}>
               <Link href="/resume" className={styles.button}>

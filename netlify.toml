@@ -2,5 +2,19 @@
   command = "npm run build"
   publish = ".next"
 
+# A sitemap plugin enabled in the Netlify UI writes its own /sitemap.xml, which
+# lists error pages and hidden posts. Send crawlers to the curated sitemap.
+[[redirects]]
+  from = "/sitemap.xml"
+  to = "/sitemap-pages.xml"
+  status = 301
+  force = true
+
+# Reachable by link, but not meant for search results.
+[[headers]]
+  for = "/docs/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 [[plugins]]
   package = "@netlify/plugin-nextjs"
